@@ -1,5 +1,5 @@
 {
-    "dia": 52,
+    "dia": 53,
     "personajes_usados": [
         "182",
         "8",
@@ -52,12 +52,13 @@
         "117",
         "21",
         "61",
-        "192"
+        "192",
+        "79"
     ],
-    "ultima_fecha": "2026-11-27",
+    "ultima_fecha": "2026-11-28",
     "ultimo_mensaje": {
-        "id": "1575889056880009238",
-        "nombre": "Olivier Armstrong",
-        "dia": 52
+        "id": "1576251415511171214",
+        "nombre": "Kazuya Mishima",
+        "dia": 53
     }
 }
