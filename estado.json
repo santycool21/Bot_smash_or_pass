@@ -1,5 +1,5 @@
 {
-    "dia": 53,
+    "dia": 54,
     "personajes_usados": [
         "182",
         "8",
@@ -53,12 +53,13 @@
         "21",
         "61",
         "192",
-        "79"
+        "79",
+        "137"
     ],
-    "ultima_fecha": "2026-11-28",
+    "ultima_fecha": "2026-11-29",
     "ultimo_mensaje": {
-        "id": "1576251415511171214",
-        "nombre": "Kazuya Mishima",
-        "dia": 53
+        "id": "1576613800801734798",
+        "nombre": "Aloy",
+        "dia": 54
     }
 }
