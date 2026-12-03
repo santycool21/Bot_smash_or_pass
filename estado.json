@@ -1,5 +1,5 @@
 {
-    "dia": 57,
+    "dia": 58,
     "personajes_usados": [
         "182",
         "8",
@@ -57,12 +57,13 @@
         "137",
         "214",
         "71",
-        "228"
+        "228",
+        "22"
     ],
-    "ultima_fecha": "2026-12-02",
+    "ultima_fecha": "2026-12-03",
     "ultimo_mensaje": {
-        "id": "1577700975966163114",
-        "nombre": "Scáthach",
-        "dia": 57
+        "id": "1578063359138603079",
+        "nombre": "Ignis Scientia",
+        "dia": 58
     }
 }
