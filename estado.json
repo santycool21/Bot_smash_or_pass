@@ -1,5 +1,5 @@
 {
-    "dia": 58,
+    "dia": 59,
     "personajes_usados": [
         "182",
         "8",
@@ -58,12 +58,13 @@
         "214",
         "71",
         "228",
-        "22"
+        "22",
+        "156"
     ],
-    "ultima_fecha": "2026-12-03",
+    "ultima_fecha": "2026-12-04",
     "ultimo_mensaje": {
-        "id": "1578063359138603079",
-        "nombre": "Ignis Scientia",
-        "dia": 58
+        "id": "1578425734198726849",
+        "nombre": "Anko Mitarashi",
+        "dia": 59
     }
 }
