@@ -1,5 +1,5 @@
 {
-    "dia": 60,
+    "dia": 61,
     "personajes_usados": [
         "182",
         "8",
@@ -60,12 +60,13 @@
         "228",
         "22",
         "156",
-        "203"
+        "203",
+        "83"
     ],
-    "ultima_fecha": "2026-12-05",
+    "ultima_fecha": "2026-12-06",
     "ultimo_mensaje": {
-        "id": "1578788119707385972",
-        "nombre": "Chrollo Lucilfer",
-        "dia": 60
+        "id": "1579150509963608236",
+        "nombre": "Mitsurugi",
+        "dia": 61
     }
 }
