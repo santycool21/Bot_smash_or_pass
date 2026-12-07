@@ -1,5 +1,5 @@
 {
-    "dia": 61,
+    "dia": 62,
     "personajes_usados": [
         "182",
         "8",
@@ -61,12 +61,13 @@
         "22",
         "156",
         "203",
-        "83"
+        "83",
+        "200"
     ],
-    "ultima_fecha": "2026-12-06",
+    "ultima_fecha": "2026-12-07",
     "ultimo_mensaje": {
-        "id": "1579150509963608236",
-        "nombre": "Mitsurugi",
-        "dia": 61
+        "id": "1579512933862608988",
+        "nombre": "Ritsuko Akagi",
+        "dia": 62
     }
 }
