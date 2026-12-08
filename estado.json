@@ -1,5 +1,5 @@
 {
-    "dia": 62,
+    "dia": 63,
     "personajes_usados": [
         "182",
         "8",
@@ -62,12 +62,13 @@
         "156",
         "203",
         "83",
-        "200"
+        "200",
+        "133"
     ],
-    "ultima_fecha": "2026-12-07",
+    "ultima_fecha": "2026-12-08",
     "ultimo_mensaje": {
-        "id": "1579512933862608988",
-        "nombre": "Ritsuko Akagi",
-        "dia": 62
+        "id": "1579875282796675117",
+        "nombre": "Elena Fisher",
+        "dia": 63
     }
 }
