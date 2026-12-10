@@ -1,5 +1,5 @@
 {
-    "dia": 64,
+    "dia": 65,
     "personajes_usados": [
         "182",
         "8",
@@ -64,12 +64,13 @@
         "83",
         "200",
         "133",
-        "230"
+        "230",
+        "122"
     ],
-    "ultima_fecha": "2026-12-09",
+    "ultima_fecha": "2026-12-10",
     "ultimo_mensaje": {
-        "id": "1580237723220840500",
-        "nombre": "Cú Chulainn",
-        "dia": 64
+        "id": "1580600075854413996",
+        "nombre": "Caitlyn",
+        "dia": 65
     }
 }
