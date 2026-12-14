@@ -1,5 +1,5 @@
 {
-    "dia": 68,
+    "dia": 69,
     "personajes_usados": [
         "182",
         "8",
@@ -68,12 +68,13 @@
         "122",
         "45",
         "193",
-        "43"
+        "43",
+        "160"
     ],
-    "ultima_fecha": "2026-12-13",
+    "ultima_fecha": "2026-12-14",
     "ultimo_mensaje": {
-        "id": "1581687207360729250",
-        "nombre": "Garrus Vakarian",
-        "dia": 68
+        "id": "1582049616092995755",
+        "nombre": "Orochimaru",
+        "dia": 69
     }
 }
