@@ -1,5 +1,5 @@
 {
-    "dia": 69,
+    "dia": 70,
     "personajes_usados": [
         "182",
         "8",
@@ -69,12 +69,13 @@
         "45",
         "193",
         "43",
-        "160"
+        "160",
+        "124"
     ],
-    "ultima_fecha": "2026-12-14",
+    "ultima_fecha": "2026-12-15",
     "ultimo_mensaje": {
-        "id": "1582049616092995755",
-        "nombre": "Orochimaru",
-        "dia": 69
+        "id": "1582412003597619201",
+        "nombre": "Katarina",
+        "dia": 70
     }
 }
