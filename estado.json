@@ -1,5 +1,5 @@
 {
-    "dia": 70,
+    "dia": 71,
     "personajes_usados": [
         "182",
         "8",
@@ -70,12 +70,13 @@
         "193",
         "43",
         "160",
-        "124"
+        "124",
+        "104"
     ],
-    "ultima_fecha": "2026-12-15",
+    "ultima_fecha": "2026-12-16",
     "ultimo_mensaje": {
-        "id": "1582412003597619201",
-        "nombre": "Katarina",
-        "dia": 70
+        "id": "1582774412304711772",
+        "nombre": "Ashe (Overwatch)",
+        "dia": 71
     }
 }
