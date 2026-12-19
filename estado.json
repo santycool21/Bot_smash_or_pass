@@ -1,5 +1,5 @@
 {
-    "dia": 73,
+    "dia": 74,
     "personajes_usados": [
         "182",
         "8",
@@ -73,12 +73,13 @@
         "124",
         "104",
         "142",
-        "220"
+        "220",
+        "13"
     ],
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "ultimo_mensaje": {
-        "id": "1583499259892990023",
-        "nombre": "Vanessa Enoteca",
-        "dia": 73
+        "id": "1583861561339150357",
+        "nombre": "Vincent Valentine",
+        "dia": 74
     }
 }
