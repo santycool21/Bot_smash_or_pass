@@ -1,5 +1,5 @@
 {
-    "dia": 74,
+    "dia": 75,
     "personajes_usados": [
         "182",
         "8",
@@ -74,12 +74,13 @@
         "104",
         "142",
         "220",
-        "13"
+        "13",
+        "194"
     ],
-    "ultima_fecha": "2026-12-19",
+    "ultima_fecha": "2026-12-20",
     "ultimo_mensaje": {
-        "id": "1583861561339150357",
-        "nombre": "Vincent Valentine",
-        "dia": 74
+        "id": "1584223957375262741",
+        "nombre": "Lust",
+        "dia": 75
     }
 }
