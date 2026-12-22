@@ -1,5 +1,5 @@
 {
-    "dia": 76,
+    "dia": 77,
     "personajes_usados": [
         "182",
         "8",
@@ -76,12 +76,13 @@
         "220",
         "13",
         "194",
-        "12"
+        "12",
+        "54"
     ],
-    "ultima_fecha": "2026-12-21",
+    "ultima_fecha": "2026-12-22",
     "ultimo_mensaje": {
-        "id": "1584586358939459836",
-        "nombre": "Lara Croft",
-        "dia": 76
+        "id": "1584948742698827950",
+        "nombre": "Judy Alvarez",
+        "dia": 77
     }
 }
