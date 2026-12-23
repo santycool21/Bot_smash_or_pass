@@ -1,5 +1,5 @@
 {
-    "dia": 77,
+    "dia": 78,
     "personajes_usados": [
         "182",
         "8",
@@ -77,12 +77,13 @@
         "13",
         "194",
         "12",
-        "54"
+        "54",
+        "68"
     ],
-    "ultima_fecha": "2026-12-22",
+    "ultima_fecha": "2026-12-23",
     "ultimo_mensaje": {
-        "id": "1584948742698827950",
-        "nombre": "Judy Alvarez",
-        "dia": 77
+        "id": "1585311140072788061",
+        "nombre": "Ken Masters",
+        "dia": 78
     }
 }
