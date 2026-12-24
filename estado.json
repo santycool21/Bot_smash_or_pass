@@ -1,5 +1,5 @@
 {
-    "dia": 78,
+    "dia": 79,
     "personajes_usados": [
         "182",
         "8",
@@ -78,12 +78,13 @@
         "194",
         "12",
         "54",
-        "68"
+        "68",
+        "164"
     ],
-    "ultima_fecha": "2026-12-23",
+    "ultima_fecha": "2026-12-24",
     "ultimo_mensaje": {
-        "id": "1585311140072788061",
-        "nombre": "Ken Masters",
-        "dia": 78
+        "id": "1585673505134088233",
+        "nombre": "Sanji",
+        "dia": 79
     }
 }
