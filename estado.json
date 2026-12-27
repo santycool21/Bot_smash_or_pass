@@ -1,5 +1,5 @@
 {
-    "dia": 81,
+    "dia": 82,
     "personajes_usados": [
         "182",
         "8",
@@ -81,12 +81,13 @@
         "68",
         "164",
         "65",
-        "240"
+        "240",
+        "184"
     ],
-    "ultima_fecha": "2026-12-26",
+    "ultima_fecha": "2026-12-27",
     "ultimo_mensaje": {
-        "id": "1586398278281330802",
-        "nombre": "Alastor",
-        "dia": 81
+        "id": "1586760679761772676",
+        "nombre": "Giyu Tomioka",
+        "dia": 82
     }
 }
