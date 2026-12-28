@@ -1,5 +1,5 @@
 {
-    "dia": 82,
+    "dia": 83,
     "personajes_usados": [
         "182",
         "8",
@@ -82,12 +82,13 @@
         "164",
         "65",
         "240",
-        "184"
+        "184",
+        "66"
     ],
-    "ultima_fecha": "2026-12-27",
+    "ultima_fecha": "2026-12-28",
     "ultimo_mensaje": {
-        "id": "1586760679761772676",
-        "nombre": "Giyu Tomioka",
-        "dia": 82
+        "id": "1587123079837130813",
+        "nombre": "Chun-Li",
+        "dia": 83
     }
 }
