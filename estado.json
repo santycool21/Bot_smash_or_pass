@@ -1,5 +1,5 @@
 {
-    "dia": 84,
+    "dia": 85,
     "personajes_usados": [
         "182",
         "8",
@@ -84,12 +84,13 @@
         "240",
         "184",
         "66",
-        "106"
+        "106",
+        "32"
     ],
-    "ultima_fecha": "2026-12-29",
+    "ultima_fecha": "2026-12-30",
     "ultimo_mensaje": {
-        "id": "1587485454025097277",
-        "nombre": "Kiriko",
-        "dia": 84
+        "id": "1587847934714581125",
+        "nombre": "Jake Muller",
+        "dia": 85
     }
 }
