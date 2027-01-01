@@ -1,5 +1,5 @@
 {
-    "dia": 86,
+    "dia": 87,
     "personajes_usados": [
         "182",
         "8",
@@ -86,12 +86,13 @@
         "66",
         "106",
         "32",
-        "235"
+        "235",
+        "87"
     ],
-    "ultima_fecha": "2026-12-31",
+    "ultima_fecha": "2027-01-01",
     "ultimo_mensaje": {
-        "id": "1588210249104490608",
-        "nombre": "Jessica Rabbit",
-        "dia": 86
+        "id": "1588572582159057042",
+        "nombre": "Terry Bogard",
+        "dia": 87
     }
 }
