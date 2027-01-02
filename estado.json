@@ -1,5 +1,5 @@
 {
-    "dia": 87,
+    "dia": 88,
     "personajes_usados": [
         "182",
         "8",
@@ -87,12 +87,13 @@
         "106",
         "32",
         "235",
-        "87"
+        "87",
+        "226"
     ],
-    "ultima_fecha": "2027-01-01",
+    "ultima_fecha": "2027-01-02",
     "ultimo_mensaje": {
-        "id": "1588572582159057042",
-        "nombre": "Terry Bogard",
-        "dia": 87
+        "id": "1588935070465654794",
+        "nombre": "Gilgamesh",
+        "dia": 88
     }
 }
